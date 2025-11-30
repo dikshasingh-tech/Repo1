@@ -1,0 +1,155 @@
+# Q1: print hello 5 times
+i = 1
+while i<= 5:
+    print("hello")
+    i +=1
+
+
+# Q2: print 1 to 5 no.
+i = 1
+while i<=5:
+    print(i)
+    i+=1
+
+# Q3: print 5 to 1 no.
+i = 5
+while i>=1:
+    print(i)
+    i-=1
+
+# Q4: print no. from 1 to 100
+i =1
+while i<=100:
+    print(i)
+    i+=1
+
+# Q5: print no. from 100 to 1
+i = 100
+while i>=1:
+    print(i)
+    i-= 1
+
+# Q6: print the multiplication table of a number n 
+# n = int(input())
+# i = 1
+# while (i<=10):
+#     print(i*n)
+#     i+=1
+
+#Q7:print the element of the gollowing list using a loop?
+list = [1,4,9,16,25,36,49,64,81,100]
+index = 0
+while (index <= len(list)-1):
+    print(list[index])
+    index+=1
+
+# Q8: use break in any question
+for i in range(100):
+    if(i==34):
+        break  #exit the loop right now
+    print(i)
+    i+=1
+
+# Q9: use the continue in any question
+for i in range(100):
+    print("printting")    
+    if(i==34):
+        continue #skip the current iteration
+    print(i)
+    i+=1
+
+# Q10: use the pass in any question
+for i in range(100):
+    pass
+
+i = 0
+while i<=100:
+    print(i)
+    i+=1
+
+# ex.2
+l = [1,34,23]
+for item in l:
+    pass
+    # print(item)
+
+# Q 11: write a program to print 1 to 50 using a while loop with 5 ka gap
+i = 0
+while (i<50):
+    print(i)
+    i +=5
+
+# Q 12: a random question
+# i = 0
+# while(i<10):
+#     print("hello guys! I am learning python. I want to become a pro in python")
+#     i +=1 
+
+#Q 13: write a program to print multiplication table of a given number using for loop.
+n = int(input("please enter a no.:"))
+i =1
+for i in range(1,11):
+    print(f"{n}*{i} = {n*i}")
+
+#Q 14: write a program to greet all the perseon names stored in a list "l" an dwhich starts with S.
+list = ["Harry","sohan","Sachin","Rahul"]
+for name in list:
+    if name.startswith ("S"):
+        print("Good morning",name) 
+
+for name in list:
+    if name.startswith("S") or name.lower().startswith("s"):
+        print("Good morning",name)    
+
+list = ["Ram","sham","Sony","Rekha"]
+i = 0
+while i<=len(list)-1:
+    name = list[i]
+    if name.lower().startswith("S"):
+       print("Good morning",name)
+    i +=1
+
+#  Q15: Write a program to find whether a given nuber is prime or not.
+# p = int(input("Enter a no."))
+# i = 0
+# while (i<p):
+#     if(p<=1):
+#         print("the no. is neither prime nor even")
+#     elif(p%2 != 0):
+#        print("The no. is prime")
+#     elif(p%2 == 0):
+#         print("the no. is composite")
+
+#Q 16: write a program to find the sum of first n natural numbers using while loop.
+
+   
+
+
+
+# write a program to find the factorial of 1sr n no. using for loop  
+n = int(input("Enter a number:"))
+fact = 1
+for i in range(1,n+1):
+    fact *= i
+    i+=1
+    
+print(f"the factorial of {n} is equal to {fact}")    
+
+# Q 16: write a program to print the following star pattern.
+"""
+   *
+  ***
+******
+
+"""
+# write a program to print multiplication table of n using for loops in reversed order.
+n = int(input("Enter a no."))
+i = 0
+for i in range(10,0,-1):
+    print(f"the of {n} with {i} is:{n*i}")
+
+
+n = int(input("Enter a no."))
+i = 0
+for i in range(10,0,-1):
+    print(n*i)
